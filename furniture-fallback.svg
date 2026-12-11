@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Art Maison furniture gallery visual fallback">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8e0d4"/><stop offset="1" stop-color="#c9bdac"/></linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9e9588"/><stop offset="1" stop-color="#72695d"/></linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#bg)"/>
+  <path d="M0 510 900 440v260H0Z" fill="#b7a895" opacity=".45"/>
+  <path d="M125 335Q125 295 165 295h570q40 0 40 40v180H125Z" fill="url(#sofa)"/>
+  <path d="M155 295v-65q0-35 38-35h514q38 0 38 35v65" fill="#b8ad9e"/>
+  <path d="M150 375h600M425 295v220" stroke="#d4c9bb" stroke-width="8" opacity=".45"/>
+  <path d="M150 515v45m600-45v45" stroke="#4f4941" stroke-width="18" stroke-linecap="round"/>
+  <text x="450" y="625" text-anchor="middle" fill="#312d27" font-family="Georgia,serif" font-size="40" letter-spacing="8">ART MAISON</text>
+  <text x="450" y="660" text-anchor="middle" fill="#6f665a" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">FURNITURE GALLERY</text>
+</svg>
